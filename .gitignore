@@ -1,0 +1,32 @@
+# 가상환경
+venv/
+env/
+ENV/
+.venv
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 테스트
+.pytest_cache/
+.coverage
+htmlcov/
+
+# 빌드
+build/
+dist/
+*.egg-info/
+
+# 기타
+.DS_Store
+*.log
